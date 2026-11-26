@@ -1,0 +1,49 @@
+text,label
+"Outcome of Board Meeting: The Board approved the audited standalone and consolidated financial results for the quarter and year ended March 31.",financial_results
+"Unaudited financial results for the quarter ended December 31 along with the limited review report of the statutory auditors.",financial_results
+"Submission of financial results for the quarter and half year ended September 30 under Regulation 33 of SEBI LODR.",financial_results
+"Press release on quarterly performance: revenue grew year on year and operating margin expanded during the quarter.",financial_results
+"Intimation of financial results for Q1: consolidated net profit and segment-wise revenue enclosed.",financial_results
+"Audited financial results for the financial year along with the auditor's report with unmodified opinion.",financial_results
+"Earnings release for the third quarter including consolidated statement of profit and loss.",financial_results
+"Results for the quarter ended June 30 approved by the Board; investor presentation attached.",financial_results
+"The Board has recommended a final dividend per equity share for the financial year, subject to shareholder approval.",dividend
+"Declaration of interim dividend and fixation of record date for determining eligible shareholders.",dividend
+"Record date for payment of special dividend to equity shareholders.",dividend
+"Intimation of record date for the purpose of second interim dividend.",dividend
+"The Board declared a third interim dividend per share; payment date communicated.",dividend
+"Dividend payout: book closure dates for the final dividend announced.",dividend
+"Shareholders approved the final dividend at the Annual General Meeting.",dividend
+"Board approved payment of interim dividend; record date fixed as per Regulation 42.",dividend
+"The Company has entered into a definitive agreement to acquire 100% equity stake in a software services firm.",acquisition_merger
+"Completion of acquisition of a wholly owned subsidiary for a cash consideration.",acquisition_merger
+"Scheme of amalgamation of the subsidiary with the Company approved by the National Company Law Tribunal.",acquisition_merger
+"Disclosure under Regulation 30: acquisition of a controlling stake in a renewable energy company.",acquisition_merger
+"The Board approved the merger of two step-down subsidiaries into the Company.",acquisition_merger
+"Signing of share purchase agreement for acquisition of a majority stake in a logistics business.",acquisition_merger
+"Composite scheme of arrangement and demerger of the consumer business into a separate listed entity.",acquisition_merger
+"Investment in equity shares resulting in the target becoming an associate company.",acquisition_merger
+"Appointment of a new Chief Executive Officer and Managing Director with effect from the first of next month.",management_change
+"Resignation of the Chief Financial Officer due to personal reasons; the Board accepted the resignation.",management_change
+"Change in Key Managerial Personnel: appointment of Company Secretary and Compliance Officer.",management_change
+"Re-appointment of an Independent Director for a second term of five years.",management_change
+"Cessation of a director upon completion of tenure and appointment of an additional director.",management_change
+"The Board appointed a new Chief Financial Officer effective immediately following the resignation of the incumbent.",management_change
+"Retirement of the Executive Chairman and elevation of the Managing Director to Chairman.",management_change
+"Change in senior management: appointment of President of the international business.",management_change
+"Credit rating agency reaffirmed the long-term rating at AAA with a stable outlook.",credit_rating
+"Intimation of credit rating: rating on non-convertible debentures upgraded by one notch.",credit_rating
+"Rating agency revised the outlook on the bank facilities from stable to negative.",credit_rating
+"Disclosure of credit rating assigned to the commercial paper programme.",credit_rating
+"The rating on long-term borrowings has been placed on watch with developing implications.",credit_rating
+"Credit rating downgraded for the term loan facilities due to elevated leverage.",credit_rating
+"Reaffirmation of short-term rating A1+ for the commercial paper.",credit_rating
+"Rating agency assigned a first-time issuer rating with a positive outlook.",credit_rating
+"The Company has received a significant order for construction of a metro rail viaduct.",order_win
+"Bagging of a large order from a public sector undertaking for transmission line projects.",order_win
+"Secured a multi-year contract from a global client for digital transformation services.",order_win
+"The heavy engineering division won orders for supply of critical equipment for a refinery.",order_win
+"Receipt of letter of award for an engineering procurement and construction contract.",order_win
+"The Company has been awarded a contract by a state government for water supply infrastructure.",order_win
+"Order inflow: the defence business won an order for supply of electronic systems.",order_win
+"Won a five-year managed services deal from a European bank.",order_win

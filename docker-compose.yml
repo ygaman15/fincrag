@@ -1,0 +1,26 @@
+# docker compose run --rm ingest     # build the index from ./data/raw (first time, and after adding PDFs)
+# docker compose up api dashboard    # API on :8000/docs, dashboard on :8501
+x-common: &common
+  build: .
+  env_file: .env
+  volumes:
+    - ./data:/app/data          # PDFs, index, cache and trained models persist on the host
+    - hf-models:/models/hf      # downloaded embedding/reranker weights persist between runs
+
+services:
+  ingest:
+    <<: *common
+    command: ["python", "-m", "finrag.ingestion.ingest"]
+    profiles: ["tools"]
+
+  api:
+    <<: *common
+    ports: ["8000:8000"]
+
+  dashboard:
+    <<: *common
+    command: ["streamlit", "run", "app/dashboard.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+    ports: ["8501:8501"]
+
+volumes:
+  hf-models:

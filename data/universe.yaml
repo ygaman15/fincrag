@@ -1,0 +1,106 @@
+# Companies the assistant knows about. Keep the corpus small and deep:
+# 10-15 companies with 2-3 years of filings beats 200 companies with one PDF each.
+#
+# ticker     NSE symbol, also used in PDF file names (TCS_AR_FY2024.pdf)
+# yf_symbol  Yahoo Finance symbol for prices and statements
+# aliases    names users might type; matched case-insensitively
+#            (aliases of 3 characters or fewer are matched case-sensitively)
+# ir_domain  investor-relations site, added to the trusted web fallback
+# financial  true for banks/NBFCs/insurers: margin, ROCE and D/E are not meaningful
+
+companies:
+  - ticker: TCS
+    yf_symbol: TCS.NS
+    name: Tata Consultancy Services
+    sector: IT Services
+    aliases: [TCS, Tata Consultancy, Tata Consultancy Services]
+    ir_domain: tcs.com
+    financial: false
+
+  - ticker: INFY
+    yf_symbol: INFY.NS
+    name: Infosys
+    sector: IT Services
+    aliases: [Infosys, Infy, INFY]
+    ir_domain: infosys.com
+    financial: false
+
+  - ticker: RELIANCE
+    yf_symbol: RELIANCE.NS
+    name: Reliance Industries
+    sector: Conglomerate
+    aliases: [Reliance, Reliance Industries, RIL]
+    ir_domain: ril.com
+    financial: false
+
+  - ticker: HDFCBANK
+    yf_symbol: HDFCBANK.NS
+    name: HDFC Bank
+    sector: Banking
+    aliases: [HDFC Bank, HDFCBANK]
+    ir_domain: hdfcbank.com
+    financial: true
+
+  - ticker: ICICIBANK
+    yf_symbol: ICICIBANK.NS
+    name: ICICI Bank
+    sector: Banking
+    aliases: [ICICI Bank, ICICI, ICICIBANK]
+    ir_domain: icicibank.com
+    financial: true
+
+  - ticker: HINDUNILVR
+    yf_symbol: HINDUNILVR.NS
+    name: Hindustan Unilever
+    sector: FMCG
+    aliases: [Hindustan Unilever, HUL, HINDUNILVR]
+    ir_domain: hul.co.in
+    financial: false
+
+  - ticker: ITC
+    yf_symbol: ITC.NS
+    name: ITC
+    sector: FMCG
+    aliases: [ITC, ITC Limited]
+    ir_domain: itcportal.com
+    financial: false
+
+  - ticker: LT
+    yf_symbol: LT.NS
+    name: Larsen & Toubro
+    sector: Capital Goods
+    aliases: [Larsen & Toubro, Larsen and Toubro, L&T, LT]
+    ir_domain: larsentoubro.com
+    financial: false
+
+  - ticker: BHARTIARTL
+    yf_symbol: BHARTIARTL.NS
+    name: Bharti Airtel
+    sector: Telecom
+    aliases: [Bharti Airtel, Airtel, BHARTIARTL]
+    ir_domain: airtel.in
+    financial: false
+
+  - ticker: ASIANPAINT
+    yf_symbol: ASIANPAINT.NS
+    name: Asian Paints
+    sector: Consumer Durables
+    aliases: [Asian Paints, ASIANPAINT]
+    ir_domain: asianpaints.com
+    financial: false
+
+  - ticker: MARUTI
+    yf_symbol: MARUTI.NS
+    name: Maruti Suzuki India
+    sector: Automobiles
+    aliases: [Maruti Suzuki, Maruti, MARUTI]
+    ir_domain: marutisuzuki.com
+    financial: false
+
+  - ticker: SUNPHARMA
+    yf_symbol: SUNPHARMA.NS
+    name: Sun Pharmaceutical Industries
+    sector: Pharmaceuticals
+    aliases: [Sun Pharma, Sun Pharmaceutical, SUNPHARMA]
+    ir_domain: sunpharma.com
+    financial: false

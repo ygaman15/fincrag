@@ -1,0 +1,3 @@
+# Only for `announcement_classifier finetune` (FinBERT). A GPU (e.g. Colab) is recommended.
+torch>=2.2
+accelerate>=0.30

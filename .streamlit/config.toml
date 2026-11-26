@@ -1,0 +1,10 @@
+[theme]
+base = "light"
+primaryColor = "#0B6E4F"            # ledger green: actions and focus
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EDF2EF" # pale green-grey sidebar and inputs
+textColor = "#17212B"
+font = "sans serif"
+
+[server]
+headless = true
