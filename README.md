@@ -1,5 +1,7 @@
 # FinCRAG — AI stock research assistant for Indian equities
 
+
+Tutorial - https://drive.google.com/file/d/1S9yeRkEvt4zxiHMK9ctFG3dOUZt8v6WV/view?usp=sharing
 A finance-adapted **Corrective RAG** system that answers questions about listed Indian companies from their annual reports, quarterly results, earnings-call transcripts and corporate announcements, combines them with computed financial ratios and technical indicators, and produces sourced research reports. Every factual sentence carries a citation, every number is checked against the evidence, and the system refuses rather than guesses when evidence is missing.
 
 It extends my earlier [CRAG---Assistant](https://github.com/ygaman15/CRAG---Assistant) (v1) for the *AI-Powered Stock Research Assistant* problem statement.
